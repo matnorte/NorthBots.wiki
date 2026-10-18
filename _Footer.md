@@ -1,0 +1,1 @@
+NorthBots · [MIT license](https://github.com/matnorte/NorthBots/blob/main/LICENSE) · [Contributing](https://github.com/matnorte/NorthBots/blob/main/CONTRIBUTING.md) · [Security reports](https://github.com/matnorte/NorthBots/blob/main/SECURITY.md) · [Known validation limits](https://github.com/matnorte/NorthBots/blob/main/BLOCKERS.md)
